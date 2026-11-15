@@ -3,11 +3,11 @@ mod mcp_launch;
 
 use mcp_launch::parse_mcp_launch;
 use std::env;
+use std::io::Write;
 use std::path::PathBuf;
 use std::process::ExitCode;
 use std::sync::Arc;
 use std::time::Duration;
-use std::io::Write;
 use weavatrix_rust::{Analyzer, Weavatrix, operations};
 
 fn main() -> ExitCode {
