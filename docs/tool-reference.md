@@ -70,6 +70,23 @@ result.
   packages, representative nested components, dominant coupling, and complete
   edge/cycle-candidate totals plus evidence-bounded hypotheses for modular,
   onion, ports-and-adapters, layered, and deployment architecture.
+  `detection.architecture.name` is the ranked style and `detection.patterns`
+  names each design pattern whose rule-table cues hit, including a structure
+  cue when the title is different. `detection.gaps` names an unfinished
+  pattern and a proved pattern that should replace a weaker one.
+  `detection.closure` says whether each pattern is proved from structure,
+  only hinted, or only titled. A cross-directory port or an inward directory
+  chain can name that style when the folder title is wrong, and mvc, mvp,
+  mvvm, cqrs, event_sourcing, event_bus, pub_sub, or plugin can name it when
+  no ranked style cleared.
+  `detection.health` summarizes the style, proved patterns, named patterns,
+  and open gaps. Uncontrolled code is counted there and does not by itself
+  raise health. Style smells stay on `health.smells`. `architecture.idiom`
+  names a language layout when that language and its folders are present, and
+  it names the style only after ranked styles miss. `repositories`, one to
+  eight, adds `detection.services` with nodes, package links, a topology,
+  gaps, and weak spots. The table is
+  `weavatrix.architecture-rules.v1`.
   `detail:"full"` returns paged typed edges and source evidence. Hypothesis
   statuses distinguish supported, candidate, contradicted, and insufficient
   evidence; the declared contract style is never an observed fact.

@@ -32,7 +32,38 @@ the component quotient is reported as architecture, not as symbol recursion.
 {"name":"architecture_inventory","arguments":{}}
 ```
 
-Read `architecture_hypotheses.hypotheses` first. `modular_source` concerns
+Read `architecture_hypotheses.detection` first, then the hypothesis rows.
+
+`detection.architecture.name` is one style: ports-and-adapters, then onion,
+then layered. `SUPPORTED` outranks `CANDIDATE`, which outranks
+`CONTRADICTED`. A cross-directory port or an inward directory chain can clear
+a style when the folder title is wrong. When none of those clear, a language
+idiom such as django, spring, react, next, or hexagonal can name it, and
+otherwise `mvc`, `mvp`, `mvvm`, `cqrs`, `event_sourcing`, `event_bus`,
+`pub_sub`, or `plugin` can name the style. No cleared style leaves `name`
+null and status `INSUFFICIENT_EVIDENCE`. `architecture.idiom` still reports
+the language layout when a ranked style wins the name. `detection.health`
+summarizes the style, proved patterns, named patterns, and open gaps.
+Uncontrolled code is counted there and does not by itself raise health.
+Style smells stay on `health.smells`. `repositories`, one to eight, adds
+`detection.services` with nodes, package links, a topology, gaps, and weak
+spots. A directory cycle is
+an unfinished layered gap and is not a layered style. `modular_source` is
+`detection.architecture.organization`, not the style name. `also` lists the
+other styles that cleared a tier. `detection.patterns` lists only patterns
+whose cues hit. A directory, type-name, or verb hit is `CANDIDATE`. A structure
+cue, or a type name that is implemented, is `SUPPORTED` when capture is
+complete, even when the title is not the pattern name. `detection.gaps`
+names an unfinished pattern, or a proved pattern that should replace a weaker
+one. `detection.closure` says `shape` when a rule can be proved, `hint` when
+only a weak structure exists, and `title` when only a name can nominate it.
+The cues are split by
+family under the rule table (`weavatrix.architecture-rules.v1`): creational,
+structural, behavioral, and the families after those. Replace one family file
+to change its cues. The declared contract style is still not evidence.
+
+Read `architecture_hypotheses.hypotheses` for the evidence behind a status.
+`modular_source` concerns
 source organization; `onion` and `layered` concern dependency direction;
 `ports_and_adapters` concerns core interfaces and adapters; `microservices`
 concerns deployment and remains unconfirmed without independent deployment
