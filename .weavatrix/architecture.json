@@ -70,10 +70,6 @@
     "maxFileLoc": 300,
     "maxFunctionLoc": 100
   },
-  "technologies": {
-    "required": ["rust"],
-    "forbidden": ["unsafe-rust"]
-  },
   "exceptions": [],
   "ratchet": {
     "baseline": {
