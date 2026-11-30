@@ -17,6 +17,7 @@ Review bounded Type-1, Type-2, or Type-3 clone families before confirming candid
 - `min_tokens` (integer, min 0).
 - `mode` ("strict" | "exact" | "renamed" | "near_miss").
 - `output_format` ("text" | "json" | "structured", default "json") — text returns one JSON text block of the full payload, not a shorter summary; json returns structured output and mirrors that JSON into text, so the answer is about twice as large; structured drops the mirror and is the smaller payload when the client reads structuredContent.
+- `repositories` (array, 1 to 8). Each item is a path or `{path, name}`. Compare those local trees with each other and report when a Cargo, npm, Go, or Python package from one is required by another. Omit it to review only the active repository. An empty list is an error. `include_strings` and generated-header detection stay on that single-repository call.
 - `top_n` (integer, min 0).
 
 ## Minimal call

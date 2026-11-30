@@ -50,6 +50,7 @@ const toolNames = [
     'get_dependents',
     'get_neighbors',
     'get_node',
+    'git_fetch',
     'git_history',
     'git_read_blob',
     'go_to_definition',
@@ -159,7 +160,7 @@ test('the plugin skill is the released Weavatrix skill', () => {
         .filter((name) => name.endsWith('.md'))
         .map((name) => name.slice(0, -3))
         .sort()
-    assert.equal(toolNames.length, 65)
+    assert.equal(toolNames.length, 66)
     assert.deepEqual(canonicalCards, toolNames)
     assert.deepEqual(bundledCards, toolNames)
     for (const name of toolNames) {

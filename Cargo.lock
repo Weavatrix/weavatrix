@@ -546,7 +546,7 @@ checksum = "ccf3ec651a847eb01de73ccad15eb7d99f80485de043efb2f370cd654f4ea44b"
 
 [[package]]
 name = "weavatrix"
-version = "1.17.19"
+version = "1.17.20"
 dependencies = [
  "blazingly-json",
  "mcport",
@@ -597,7 +597,9 @@ checksum = "64bb8dc309d55d1b3742f2868554bb373f19959c19c146b6e607d7d5ab5aaaca"
 
 [[package]]
 name = "weavatrix-rust"
-version = "2.17.17"
+version = "2.17.18"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d2955030863c3f4aced63c1e3dbcf7b7f459fe76aba21269d3cba1c987cd2f08"
 dependencies = [
  "blazingly-json",
  "proc-macro2",

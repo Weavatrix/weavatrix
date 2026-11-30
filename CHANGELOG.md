@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.17.20 - 2026-11-30
+
+- Pin `weavatrix-rust` 2.17.18.
+- Document `architecture_inventory` and clone detection in the README, the
+  tool reference, and the skill cards.
+- Bring the plugin manifests and marketplaces from 1.17.8 to the product
+  version and copy the released skill into the plugin, so the plugin manifest
+  tests pass again.
+
 ## 1.17.19 - 2026-11-13
 
 - Pin `weavatrix-rust` 2.17.17.

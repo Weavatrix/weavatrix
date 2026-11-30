@@ -26,6 +26,22 @@ contracts. Do not call it merely because the server is available.
 2. For "what is this repository's architecture?", including "is it onion,
    modular, layered, or ports-and-adapters?", call `architecture_inventory`
    with no `detail` argument (bounded summary). Read
+   `architecture_hypotheses.detection` first. `architecture.name` is the
+   ranked style, `architecture.organization` is modular source, and
+   `patterns` names each design pattern whose cues hit, including a shape when
+   the title is different. `gaps` names an unfinished pattern and a proved
+   pattern that should replace a weaker one. `closure` says whether each
+   pattern is proved from structure, only hinted, or only titled. A
+   cross-directory port or an inward directory chain can name that style
+   when the folder title is wrong, and `mvc`, `mvp`, `mvvm`, `cqrs`,
+   `event_sourcing`, `event_bus`, `pub_sub`, or `plugin` can name it when no
+   ranked style cleared. `health` summarizes the style, proved patterns,
+   named patterns, and open gaps. Uncontrolled code is counted there and does
+   not by itself raise health. Style smells stay on `health.smells`.
+   `architecture.idiom` names a language layout when that language and its
+   folders are present, and it names the style only after ranked styles miss.
+   `repositories`, one to eight, adds `detection.services` with nodes,
+   package links, a topology, gaps, and weak spots. Then read
    `architecture_hypotheses.hypotheses`: report each relevant `SUPPORTED`,
    `CANDIDATE`, `CONTRADICTED`, or `INSUFFICIENT_EVIDENCE` status with one
    decisive dependency witness or missing signal. Explain the result,

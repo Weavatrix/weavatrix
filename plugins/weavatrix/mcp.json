@@ -6,7 +6,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "weavatrix@1.17.19",
+        "weavatrix@1.17.20",
         "mcp",
         "${workspaceFolder}",
         "--output-format=structured"
