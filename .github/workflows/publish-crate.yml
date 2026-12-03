@@ -1,12 +1,6 @@
 name: Publish Weavatrix crate
 
 on:
-  push:
-    branches:
-      - main
-    paths:
-      - Cargo.toml
-      - Cargo.lock
   workflow_dispatch:
     inputs:
       authentication:
